@@ -1,0 +1,12 @@
+![](http://businessblog.o2.co.uk/wp-content/uploads/2014/10/sharing-economy-1300x600.jpg)
+Maintaining a good work environment has become a necessity for every organization these days. Working all day is not fun. It involves a lot of hardwork and day to day tensions and stresses. Thus maintaining a good work culture is not only beneficial for the employees but also the organization. It is very important to create a work environment that is fun and that encourages the employees to work hard and that too joyfully. Maintaining a good work environment is not an easy task.
+
+You can have a look at the following points to get an idea about the various ways you can maintain a good work culture at your organization.
+
+* **Get Moving-** Regular exercise and activity is a great way of motivating the employees to work harder and encouraging fitness.Infact it has been proved that 5 to 10 minutes of dance therapy in the morning keep people happy. Just switch on the music and the employees can dance before starting their work. You can host occasional running competitions also to keep them motivated and healthy.
+* **Decorate your office well-** The interiors of your office also matters a lot. Using vibrant colours like orange and red increases the productivity level of the employees. It also feels good to work in an office that has been decorated well.
+* **Host Lunches-** Hosting team lunches and dinners is also a very good way to encourage employees to work harder. It also helps them cope with the daily work pressure and also help the employees communicate with their colleagues. This also builds a strong rapport among the workers and encourages team spirit among them.
+* **Celebrate-** Another way of maintaining a good work culture is celebrating birthdays and other important occasions. Celebrations of birthdays of your employees will make them feel valued and keep them happy and content.
+* **Show Gratitude-** Showing appreciation is also very important. Let the employees know that they are doing good and reward the occasionally for their achievements. This will boost their confidence and push them to work harder. They will feel happy that their efforts are being recognized.
+
+It is the employees who make up the organization and therefore hiring is one of the most difficult tasks that one has to do. One of the best thing that you can do is hire [hr agencies](https://www.globalhunt.in/) as they will help you hire the apt candidates for your organization. While hiring an agency, hire someone experienced and reliable.
